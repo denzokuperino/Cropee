@@ -1,0 +1,10 @@
+/target/
+*.pdb
+*.exe
+*.log
+*.tmp
+.vs/
+.idea/
+Thumbs.db
+Desktop.ini
+.env
